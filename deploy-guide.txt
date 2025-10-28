@@ -1,0 +1,14 @@
+DEPLOY GUIDE (Render + Vercel)
+
+1) Create a new GitHub repository and push this project (all files at root).
+2) On Render.com create a new Web Service for backend:
+   - Connect GitHub, select repo
+   - Root directory: (leave empty) or specify server if you split
+   - Build Command: npm install
+   - Start Command: npm start
+3) For frontend on Vercel:
+   - Create a new project on Vercel, link GitHub
+   - Set Root Directory to client
+   - Build Command: npm run build
+   - Output Directory: build
+4) After deployment, set REACT_APP_API_BASE in Vercel to your backend URL (e.g. https://your-backend.onrender.com)
